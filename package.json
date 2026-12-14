@@ -1,0 +1,45 @@
+{
+  "name": "clipfit",
+  "version": "0.0.6",
+  "description": "Fit a video into a file size limit with two-pass H.264 encoding and optional crop",
+  "keywords": [
+    "cli",
+    "compress",
+    "ffmpeg",
+    "limit",
+    "mp4",
+    "size",
+    "video"
+  ],
+  "homepage": "https://github.com/heleg/clipfit#readme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heleg/clipfit.git"
+  },
+  "bin": {
+    "clipfit": "dist/clipfit.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "bun check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "prepublishOnly": "bun run build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsdown": "^0.23.10"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": ["dist/**"],
+  "proseWrap": "always",
+  "printWidth": 80,
+  "sortPackageJson": true,
+  "sortImports": true
+}
