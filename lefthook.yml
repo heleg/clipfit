@@ -1,0 +1,8 @@
+---
+pre-commit:
+  piped: true
+  jobs:
+    - run: bun lint:fix
+      stage_fixed: true
+    - run: bun fmt
+      stage_fixed: true
